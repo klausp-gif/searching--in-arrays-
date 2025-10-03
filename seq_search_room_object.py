@@ -9,8 +9,9 @@ def seq_search_room_object(name, reservations):
     index = 0
 
     while index < len(reservations):
-        if reservations[index].name == name:
-            return reservations[index].room
+        r = reservations[index]
+        if r.name == name:
+            return r.room
         index += 1
 
     return -1
